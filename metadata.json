@@ -1,0 +1,5 @@
+{
+  "name": "AgriGuardian",
+  "description": "AI-powered agricultural advisory agent for crop disease identification, pest management, and farming decisions.",
+  "requestFramePermissions": ["camera"]
+}
